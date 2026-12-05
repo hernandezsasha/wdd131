@@ -1,0 +1,33 @@
+@media screen and (min-width: 601px) {
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    main {
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 30px;
+    }
+
+    main section {
+        padding: 25px;
+        margin-bottom: 30px;
+    }
+
+    table {
+        font-size: 16px;
+    }
+
+    th,
+    td {
+        padding: 15px;
+    }
+
+}

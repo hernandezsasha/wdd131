@@ -1,0 +1,220 @@
+/*--- Configurações gerais ---*/
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #FAF6F4;
+    color: #3B232A;
+    font-family: "Open Sans", sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+}
+
+/*--- Cabeçalho ---*/
+header {
+    background-color: #3B232A;
+    color: #fff;
+    padding: 25px;
+    text-align: center;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Poppins", sans-serif;
+}
+
+/*--- Navegação ---*/
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+}
+
+nav a:hover {
+    color: #B76E79;
+}
+
+/*--- Conteúdo principal ---*/
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    flex: 1;
+}
+
+section {
+    background-color: #F3E6E8;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(59, 35, 42, 0.1);
+}
+
+h2 {
+    color: #3B232A;
+    border-bottom: 2px solid #B76E79;
+    padding-bottom: 8px;
+}
+
+/*--- Rodapé ---*/
+footer {
+    background-color: #3B232A;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+}
+
+footer a {
+    color: #fff;
+}
+
+footer a:visited {
+    color: #fff;
+}
+
+footer a:hover {
+    color: #B76E79;
+}
+
+/*--- Links do conteúdo principal ---*/
+main a,
+main a:visited {
+    color: #3B232A;
+}
+
+main a:hover,
+main a:focus-visible {
+    color: #8F4D59;
+}
+
+/*--- Formulários ---*/
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+form label {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+form input,
+form select {
+    padding: 10px;
+    border: 1px solid #3B232A;
+    border-radius: 5px;
+    font-family: "Open Sans", sans-serif;
+    margin-bottom: 15px;
+}
+
+form button {
+    background-color: #8F4D59;
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #3B232A;
+}
+
+/*--- Botões de tarefas ---*/
+#lista-pendentes div,
+#lista-concluidas div {
+    background-color: #F3E6E8;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border-left: 5px solid #B76E79;
+}
+
+#lista-pendentes p,
+#lista-concluidas p {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+#lista-pendentes button {
+    background-color: #8F4D59;
+    color: #fff;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#lista-pendentes button:hover {
+    background-color: #3B232A;
+}
+
+#lista-concluidas div {
+    background-color: #F3E6E8;
+    border-left-color: #B76E79;
+    opacity: 0.8;
+}
+
+/*--- Tabelas ---*/
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #B76E79;
+}
+
+th {
+    background-color: #3B232A;
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #F3E6E8;
+}
+
+tbody tr:hover {
+    background-color: #EBD5D9;
+}
+
+/*--- Acessibilidade ---*/
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid #B76E79;
+    outline-offset: 3px;
+}
+
+/*--- Menu responsivo ---*/
+#menu-button {
+    display: none;
+    background-color: #3B232A;
+    color: #fff;
+    border: 1px solid #B76E79;
+    border-radius: 5px;
+    padding: 8px 12px;
+    cursor: pointer;
+}

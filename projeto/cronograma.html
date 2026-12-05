@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Organize seus horários de estudo com o Meu Tempo.">
+    <title>Cronograma | Meu Tempo | Sasha Hernandez</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="estilos/base.css">
+    <link rel="stylesheet" href="estilos/base-pequena.css" media="screen and (max-width: 600px)">
+    <link rel="stylesheet" href="estilos/base-grande.css" media="screen and (min-width: 601px)">
+    <link rel="icon" href="imagens/favicon.svg" type="image/svg+xml">
+</head>
+
+<body>
+
+    <header>
+        <h1>Meu Tempo – Organizador de Estudos</h1>
+
+        <button id="menu-button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+        <nav id="menu">
+            <a href="index.html">Início</a>
+            <a href="tarefas.html">Minhas Tarefas</a>
+            <a href="cronograma.html">Cronograma</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Meu cronograma de estudos</h2>
+            <p>Planeje seus horários e organize sua rotina de estudos.</p>
+
+            <h3>Adicionar atividades</h3>
+
+            <form id="form-cronograma">
+
+                <label for="atividade">Nome da atividade:</label>
+                <input type="text" id="atividade" required>
+
+                <label for="materia-cronograma">Matéria:</label>
+                <input type="text" id="materia-cronograma" required>
+
+                <label for="dia-semana">Dia da semana:</label>
+                <select id="dia-semana" required>
+                    <option value="">Selecione um dia</option>
+                    <option value="Segunda-feira">Segunda-feira</option>
+                    <option value="Terça-feira">Terça-feira</option>
+                    <option value="Quarta-feira">Quarta-feira</option>
+                    <option value="Quinta-feira">Quinta-feira</option>
+                    <option value="Sexta-feira">Sexta-feira</option>
+                    <option value="Sábado">Sábado</option>
+                    <option value="Domingo">Domingo</option>
+                </select>
+
+                <label for="horario">Horário:</label>
+                <input type="time" id="horario" required>
+
+                <button type="submit">Adicionar atividade</button>
+            </form>
+        </section>
+        <section>
+            <h2>Visualizar cronograma</h2>
+
+            <label for="visualizacao">tipo de visualização</label>
+            <select id="visualizacao">
+                <option value="semanal">Semanal</option>
+                <option value="diaria">Diária</option>
+            </select>
+            <div id="filtro-dia-container">
+                <label for="filtro-dia">Escolha o dia</label>
+                <select id="filtro-dia">
+                    <option value="Segunda-feira">Segunda-feira</option>
+                    <option value="Terça-feira">Terça-feira</option>
+                    <option value="Quarta-feira">Quarta-feira</option>
+                    <option value="Quinta-feira">Quinta-feira</option>
+                    <option value="Sexta-feira">Sexta-feira</option>
+                    <option value="Sábado">Sábado</option>
+                    <option value="Domingo">Domingo</option>
+                </select>
+            </div>
+
+            <div id="lista-cronograma"></div>
+        </section>
+
+    </main>
+
+    <script src="scripts/menu.js" defer></script>
+    <script src="scripts/cronograma.js"></script>
+
+    <footer>
+        <p>&copy; 2026 Sasha Hernandez</p>
+        <p>Última Modificação: <span id="ultima-modificacao"></span></p>
+        <a href="referencias.html">Referências</a>
+    </footer>
+
+</body>
+
+</html>
